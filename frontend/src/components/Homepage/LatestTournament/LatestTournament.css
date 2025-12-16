@@ -1,0 +1,160 @@
+.latest-tournament {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.latest-tournament h2 {
+  text-align: center;
+  font-size: 36px; 
+  color: #28a745;
+  margin-bottom: 48px; 
+}
+
+.separator {
+  width: 100%;
+  border: 1px solid #28a745;
+  margin: 20px 0;
+}
+
+.tournament-card {
+  padding: 32px; 
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 165, 30, 0.352);
+  border-radius: 10px;
+  padding: 20px;
+  width: 80%;
+  max-width: 1000px;
+  display: flex;
+  flex-direction: column;
+}
+
+.tournament-header {
+  display: flex;
+  flex-direction: column; 
+  align-items: center; 
+  margin-bottom: 32px; 
+}
+
+.tournament-header h3 {
+  color: #28a745;
+  font-size: 24px;
+  margin-bottom: 8px; 
+  text-align: center;
+}
+
+.date {
+  color: #28a745; 
+  font-size: 14.4px; 
+}
+
+.team {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.team img {
+  width: 200px !important;  
+  height: 200px !important; 
+  border-radius: 50%;
+  border: 3px solid #28a745;
+  margin-bottom: 10px;
+}
+
+.team-name {
+  color: #28a745; 
+  font-size: 24px;
+  margin-bottom: 8px; 
+  text-align: center;
+}
+
+.total-score {
+  color: #28a745;
+  font-size: 24px;
+  padding: 5%;
+  text-align: center; 
+  margin-top: 8px; 
+  flex-wrap: nowrap;
+}
+
+.star-player {
+  border-top: 1px solid #ddd;
+  padding-top: 32px; 
+  margin-top: 32px; 
+  text-align: center;
+}
+
+.star-player h4 {
+  color: #28a745;
+  font-size: 24px;
+  text-align: center;
+}
+
+.star-player p {
+  color: #28a745;
+  font-size: 24px;
+  margin-bottom: 10px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.tournament-info {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  align-items: center;
+  justify-items: center;
+  margin: 20px 0;
+}
+
+@media screen and (min-width: 768px) {
+  .tournament-info {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.tournament-details {
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .tournament-details {
+    text-align: left;
+  }
+}
+
+.winner-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.winner-logo img {
+  width: min(300px, 90%);
+  height: auto;
+  border: #0e2e52;
+}
+
+.player-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+@media screen and (min-width: 768px) {
+  .player-info {
+    flex-direction: row;
+  }
+}
+
+.player-image {
+  width: clamp(100px, 25vw, 150px);
+  height: clamp(100px, 25vw, 150px);
+  margin: clamp(10px, 2vw, 20px);
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0, 165, 30, 0.5);
+}

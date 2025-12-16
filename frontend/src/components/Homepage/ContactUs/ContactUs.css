@@ -1,0 +1,140 @@
+.contact-banner {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 10px;
+  background: linear-gradient(to right, #0e2e52b5, #1e63b2);
+  border: 1px solid #1e63b2;
+  border-radius: 8px;
+  margin: 0 10% 10%;
+}
+
+.contact-text {
+  flex: 1;
+  margin: 20px;
+}
+
+.contact-text h1 {
+  font-size: 32px;
+  color: #ffffff;
+  margin: 5% 15% 5% 15%;
+}
+
+.contact-text p {
+  font-size: 18px;
+  color: #ffffff;
+  margin: 0 15%;
+}
+
+.contact-button {
+  display: inline-block;
+  padding: 10px 20px;
+  background: linear-gradient(to right, #94a8c0b5, #9bafc6);
+  color: white;
+  text-decoration: none;
+  font-size: 22px;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+  margin: 15px 13%;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.contact-button:hover {
+  background-color: #0e2e52b5;
+  transform: scale(1.05);
+}
+
+.contact-image {
+  flex: 0;
+  margin-left: auto;
+}
+
+.contact-image img {
+  max-width: 400px;
+  border-radius: 8px;
+  margin-right: 100px;
+}
+
+@media (max-width: 992px) {
+  .contact-banner {
+    margin: 0 5% 8%;
+  }
+
+  .contact-text h1 {
+    font-size: 28px;
+    margin: 4% 10% 4% 10%;
+  }
+
+  .contact-text p {
+    font-size: 16px;
+    margin: 0 10%;
+  }
+
+  .contact-button {
+    font-size: 20px;
+    margin: 12px 10%;
+  }
+
+  .contact-image img {
+    max-width: 300px;
+    margin-right: 50px;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-banner {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .contact-text {
+    margin: 10px;
+  }
+
+  .contact-text h1 {
+    font-size: 24px;
+    margin: 3% 5%;
+  }
+
+  .contact-text p {
+    margin: 0 5%;
+  }
+
+  .contact-button {
+    font-size: 18px;
+    margin: 10px 5%;
+  }
+
+  .contact-image {
+    margin: 20px auto;
+  }
+
+  .contact-image img {
+    max-width: 250px;
+    margin-right: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-banner {
+    margin: 0 3% 6%;
+  }
+
+  .contact-text h1 {
+    font-size: 20px;
+  }
+
+  .contact-text p {
+    font-size: 14px;
+  }
+
+  .contact-button {
+    font-size: 16px;
+    padding: 8px 16px;
+  }
+
+  .contact-image img {
+    max-width: 200px;
+  }
+}

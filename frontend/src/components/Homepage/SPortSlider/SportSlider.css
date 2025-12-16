@@ -1,0 +1,45 @@
+.slider-container {
+  position: relative;
+  max-width: 100%;
+  margin: auto;
+  overflow: hidden;
+  background-color: #1e63b29a;
+  margin-bottom: 30px;
+}
+
+.slider {
+  display: flex;
+  gap: 10px;
+  scroll-behavior: unset; /* Disable smooth scrolling for infinite scroll */
+  overflow: hidden;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* Internet Explorer and Edge */
+}
+
+.slider::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, and Edge */
+}
+
+.slide-image {
+  width: 200px;
+  height: 200px;
+  display: block;
+  margin: 5px 10px;
+  flex-shrink: 0;
+}
+
+@media screen and (max-width: 768px) {
+  .slide-image {
+    width: 150px;
+    height: 150px;
+    margin: 3px 8px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .slide-image {
+    width: 120px;
+    height: 120px;
+    margin: 2px 5px;
+  }
+}

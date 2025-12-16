@@ -1,0 +1,32 @@
+.intro {
+  padding: 4rem 2rem;
+  background-image: url('../../images/intro-background.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.slogan {
+  font-size: 46px;
+  text-align: start;
+  color: #ffffff;
+  margin-bottom: 5%;
+  margin-left: 5%;
+  font-weight: bold;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.intro-text {
+  max-width: 800px;
+  margin: 5% 5%;
+  font-size: clamp(16px, 2vw, 18px);
+  color: #ffffff;
+  width: 90%;
+}
+
+@media screen and (min-width: 768px) {
+  .intro-text {
+    margin: 5% 35% 0 5%;
+    width: auto;
+  }
+}

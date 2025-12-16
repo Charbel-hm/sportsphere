@@ -1,0 +1,47 @@
+.banner {
+    background-color: #0e2e52;
+    color: #f4f4f4;
+    font-size: 22px;
+    text-align: center;
+    padding: 4rem 2rem;
+    margin-top: var(--header-height);
+}
+  
+.banner h2 {
+    color: #f4f4f4;
+    font-size: 64px;
+    margin-bottom: 1rem;
+}
+
+@media (max-width: 992px) {
+    .banner {
+        padding: 3rem 1.5rem;
+        font-size: 20px;
+    }
+
+    .banner h2 {
+        font-size: 52px;
+    }
+}
+
+@media (max-width: 768px) {
+    .banner {
+        padding: 2.5rem 1rem;
+        font-size: 18px;
+    }
+
+    .banner h2 {
+        font-size: 42px;
+    }
+}
+
+@media (max-width: 480px) {
+    .banner {
+        padding: 2rem 0.8rem;
+        font-size: 16px;
+    }
+
+    .banner h2 {
+        font-size: 32px;
+    }
+}

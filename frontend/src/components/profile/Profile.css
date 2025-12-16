@@ -1,0 +1,258 @@
+.profile-page-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #fafafa; 
+}
+
+.profile-box {
+  width: 100%;
+  max-width: 600px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  position: relative; 
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.profile-picture {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid #ddd;
+}
+
+.profile-picture img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profile-details h1 {
+  margin: 10px 0;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.upcoming-matches {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.upcoming-matches h2 {
+  font-size: 18px;
+  font-weight: bold;
+  text-decoration: dotted;
+}
+
+.upcoming-matches ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.upcoming-matches li {
+  padding: 8px;
+  background-color: #f0f0f0;
+  border-radius: 8px;
+  margin-top: 5px;
+}
+
+.profile-actions {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+.dropdown-btn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #333;
+}
+
+.dropdown-menu {
+  position: absolute;
+  right: 0;
+  top: 30px;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 150px;
+  display: none; /* Initially hidden */
+}
+
+.dropdown-menu button {
+  width: 100%;
+  padding: 10px;
+  background: none;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.dropdown-menu button:hover {
+  background-color: #f2f2f2;
+}
+
+.profile-actions .dropdown-menu {
+  display: block;
+  color: black;
+}
+
+.edit-profile {
+  color: rgb(7, 2, 54);
+}
+
+.sign-out {
+  color: rgb(7, 2, 54);
+}
+
+.delete-profile {
+  color: rgb(7, 2, 54);
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+.bio-box {
+  margin-top: 20px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1); /* Soft shadow for depth */
+}
+
+.bio-input {
+  width: 100%;
+  height: 150px;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  resize: none;
+  font-size: 16px; /* Slightly larger font for better readability */
+  background-color: #fff; /* Clean background for the input */
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1); /* Light shadow around input */
+}
+
+.bio-input:focus {
+  outline: none;
+  border-color: #007BFF;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+.profile-picture {
+  position: relative;
+}
+
+.change-pic-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* Center the button */
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 12px;
+  text-align: center;
+}
+
+.change-pic-btn input {
+  display: none; /* Hide the file input */
+}
+
+.profile-picture img {
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Media Queries for Responsiveness */
+@media screen and (max-width: 768px) {
+  .profile-box {
+    max-width: 90%;
+    padding: 15px;
+  }
+
+  .profile-picture {
+    width: 100px;
+    height: 100px;
+  }
+
+  .profile-details h1 {
+    font-size: 20px;
+  }
+
+  .bio-box {
+    padding: 15px;
+  }
+
+  .bio-input {
+    height: 120px;
+    font-size: 14px;
+  }
+
+  .dropdown-menu {
+    width: 130px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .profile-box {
+    max-width: 95%;
+    padding: 10px;
+  }
+
+  .profile-picture {
+    width: 80px;
+    height: 80px;
+  }
+
+  .profile-details h1 {
+    font-size: 18px;
+  }
+
+  .upcoming-matches h2 {
+    font-size: 16px;
+  }
+
+  .upcoming-matches li {
+    padding: 6px;
+    font-size: 14px;
+  }
+
+  .bio-box {
+    padding: 10px;
+  }
+
+  .bio-input {
+    height: 100px;
+    padding: 8px;
+    font-size: 13px;
+  }
+
+  .dropdown-menu {
+    width: 120px;
+  }
+
+  .dropdown-menu button {
+    padding: 8px;
+    font-size: 13px;
+  }
+}

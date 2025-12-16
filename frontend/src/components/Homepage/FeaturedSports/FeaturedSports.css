@@ -1,0 +1,155 @@
+.featured-sports {
+  padding: 4rem 2rem;
+  background-color: #fff;
+}
+
+.featured-sports h2 {
+  padding: 10px;
+  text-align: center;
+  font-size: 36px;
+  color: #ffffff;
+  margin-bottom: 5%;
+  background: linear-gradient(to right, #ffffff, #0e2e52, #ffffff);
+}
+
+.featured-sports-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.featured-sports-card {
+  background-color: #0e2e52;
+  color: white;
+  padding: 2rem;
+  border-radius: 8px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.featured-sports-card:hover {
+  transform: scale(105%);
+  background-color: white;
+  color: #0e2e52;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.featured-sports-card:hover img {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.featured-sports-card:hover button {
+  background-color: #0e2e52;
+  color: white;
+}
+
+.featured-sports-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 1.5rem;
+}
+
+.featured-sports-card h3 {
+  margin-bottom: 1.5rem;
+  font-size: 24px;
+}
+
+.featured-sports-card button {
+  background-color: white;
+  color: #0e2e52;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 4px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.featured-sports-card button:hover {
+  background-color: white;
+  color: #0e2e52;
+  transform: scale(1.05);
+}
+
+@media (max-width: 992px) {
+  .featured-sports {
+    padding: 3rem 1.5rem;
+  }
+
+  .featured-sports h2 {
+    font-size: 32px;
+  }
+
+  .featured-sports-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+
+  .featured-sports-card h3 {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 768px) {
+  .featured-sports {
+    padding: 2.5rem 1rem;
+  }
+
+  .featured-sports h2 {
+    font-size: 28px;
+  }
+
+  .featured-sports-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    max-width: 500px;
+  }
+
+  .featured-sports-card {
+    padding: 1.5rem;
+  }
+
+  .featured-sports-card img {
+    height: 180px;
+  }
+
+  .featured-sports-card h3 {
+    font-size: 20px;
+  }
+
+  .featured-sports-card button {
+    padding: 0.7rem 1.3rem;
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .featured-sports {
+    padding: 2rem 0.8rem;
+  }
+
+  .featured-sports h2 {
+    font-size: 24px;
+  }
+
+  .featured-sports-card {
+    padding: 1.2rem;
+  }
+
+  .featured-sports-card img {
+    height: 160px;
+  }
+
+  .featured-sports-card h3 {
+    font-size: 18px;
+    margin-bottom: 1rem;
+  }
+
+  .featured-sports-card button {
+    padding: 0.6rem 1.2rem;
+    font-size: 14px;
+  }
+}

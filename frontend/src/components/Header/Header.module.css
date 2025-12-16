@@ -1,0 +1,152 @@
+.header {
+  background-color: #EEEEEE;
+  color: #134B70;
+  box-shadow: 0 0 10px 4px rgba(0, 0, 0, 0.459);
+  position: sticky;
+  top: 0;
+  font-size: 16px;
+  width: 100vw;
+  z-index: 1000;
+  padding: 10px 20px;
+  height: 110px;
+}
+
+.headerGrid {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 2rem;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  justify-items: space-between;
+}
+
+.navContainer {
+  text-align: center;
+  color: #134B70;
+  font-size: 28px;
+}
+
+.logoContainer {
+  justify-self: start;
+}
+
+.logo {
+  height: 60px;
+  width: auto;
+  transition: ease 0.3s;
+}
+
+.logo:hover {
+  transform: scale(0.9);
+}
+
+.iconsContainer {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-self: end;
+}
+
+.icon {
+  display: inline-block;
+  cursor: pointer;
+  transition: ease 0.3s;
+}
+
+.icon:hover {
+  transform: scale(0.8);
+}
+
+.icon:active {
+  transform: scale(1.1);
+}
+
+.iconImage {
+  color: #134B70;
+  height: 60px;
+  width: 60px;
+  transition: color 0.3s ease;
+}
+
+@media (max-width: 992px) {
+  .header {
+    height: 90px;
+    padding: 8px 15px;
+  }
+
+  .headerGrid {
+    gap: 1.5rem;
+  }
+
+  .navContainer {
+    font-size: 24px;
+  }
+
+  .logo {
+    height: 50px;
+  }
+
+  .iconImage {
+    height: 50px;
+    width: 50px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    height: 80px;
+    padding: 8px 12px;
+  }
+
+  .headerGrid {
+    grid-template-columns: auto 1fr auto;
+    gap: 1rem;
+  }
+
+  .navContainer {
+    font-size: 20px;
+  }
+
+  .logo {
+    height: 40px;
+  }
+
+  .iconsContainer {
+    gap: 15px;
+  }
+
+  .iconImage {
+    height: 40px;
+    width: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    height: 70px;
+    padding: 5px 10px;
+  }
+
+  .headerGrid {
+    gap: 0.5rem;
+  }
+
+  .navContainer {
+    font-size: 16px;
+  }
+
+  .logo {
+    height: 35px;
+  }
+
+  .iconsContainer {
+    gap: 10px;
+  }
+
+  .iconImage {
+    height: 35px;
+    width: 35px;
+  }
+}
