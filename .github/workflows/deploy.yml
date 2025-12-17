@@ -18,8 +18,6 @@ jobs:
       uses: actions/setup-node@v3
       with:
         node-version: '18'
-        cache: 'npm'
-        cache-dependency-path: server/package-lock.json
 
     - name: Install dependencies
       working-directory: ./server
@@ -28,7 +26,7 @@ jobs:
     - name: Generate deployment package
       working-directory: ./server
       run: |
-        zip -r deploy.zip . -x "*.git*" "*.env*" "node_modules/*"
+        zip -r ../deploy.zip . -x "*.git*" "*.env*" "node_modules/*" "*.zip"
 
     - name: Deploy to EB
       uses: einaregilsson/beanstalk-deploy@v22
@@ -39,5 +37,5 @@ jobs:
         environment_name: ${{ secrets.EB_ENVIRONMENT_NAME }}
         region: ${{ secrets.AWS_REGION }}
         version_label: ${{ github.sha }}
-        deployment_package: server/deploy.zip
+        deployment_package: deploy.zip
         wait_for_environment_recovery: 300
