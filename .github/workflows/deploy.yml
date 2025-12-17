@@ -26,7 +26,7 @@ jobs:
     - name: Generate deployment package
       working-directory: ./server
       run: |
-        zip -r ../deploy.zip . -x "*.git*" "*.env*" "node_modules/*" "*.zip"
+        zip -r ../server.zip . -x "*.git*" "*.env*" "node_modules/*" "*.zip"
 
     - name: Deploy to EB
       uses: einaregilsson/beanstalk-deploy@v22
